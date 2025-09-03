@@ -1,0 +1,240 @@
+<!DOCTYPE html><html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Danar.co</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f5f5f5;
+      color: #333;
+      scroll-behavior: smooth;
+    }
+    header {
+      background: #1e1e2f;
+      color: white;
+      padding: 15px;
+      text-align: center;
+    }
+    nav {
+      display: flex;
+      justify-content: center;
+      background: #333;
+      flex-wrap: wrap;
+    }
+    nav a {
+      color: white;
+      padding: 14px 20px;
+      text-decoration: none;
+      display: block;
+      transition: background 0.3s;
+    }
+    nav a:hover, nav a.active {
+      background: #575757;
+    }
+    #searchBar {
+      margin: 10px auto;
+      display: block;
+      padding: 8px;
+      width: 50%;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+    }
+    section {
+      padding: 40px;
+      max-width: 1000px;
+      margin: auto;
+      background: white;
+      margin-top: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      opacity: 0;
+      transform: translateY(30px);
+      transition: opacity 0.8s ease, transform 0.8s ease;
+    }
+    section.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    h2 {
+      border-bottom: 2px solid #ddd;
+      padding-bottom: 10px;
+      margin-bottom: 20px;
+    }
+    pre {
+      background: #1e1e2f;
+      color: #00ff99;
+      padding: 15px;
+      border-radius: 6px;
+      overflow-x: auto;
+    }
+    footer {
+      background: #1e1e2f;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 20px;
+    }
+    #toTop {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      padding: 10px;
+      background: #333;
+      color: #fff;
+      border: none;
+      border-radius: 6px;
+      display: none;
+      cursor: pointer;
+    }
+    .social-links a {
+      margin: 0 10px;
+      color: #1e1e2f;
+      text-decoration: none;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🌐 Portofolio Danar</h1>
+    <p>Algoritma | Programming | Cyber Security | Sistem Komputer | Server</p>
+  </header>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#algoritma">Algoritma</a>
+    <a href="#programming">Programming</a>
+    <a href="#cyber">Cyber Security</a>
+    <a href="#sistem">Sistem Komputer</a>
+    <a href="#server">Server</a>
+    <a href="#portfolio">Portfolio</a>
+    <a href="#tentang">Tentang</a>
+  </nav>  <input type="text" id="searchBar" placeholder="Cari di halaman...">  <section id="home">
+    <h2>Home</h2>
+    <p>Selamat datang disini! Website ini membahas tentang algoritma, dunia programmer, keamanan cyber, sistem komputer, hingga server modern. Juga berisi URL untuk mengunjungi Tik Tok, Instagram, dan gmail untuk mengontak aku.</p>
+  </section>  <section id="algoritma">
+    <h2>Algoritma</h2>
+    <p>Algoritma adalah langkah-langkah logis yang disusun untuk menyelesaikan masalah.</p>
+    <pre>
+Algoritma Hitung Luas Persegi Panjang:
+1. Masukkan panjang
+2. Masukkan lebar
+3. Luas = panjang * lebar
+4. Tampilkan hasil
+    </pre><h3>Hitung Luas Persegi Panjang</h3>
+<input type="number" id="panjang" placeholder="Panjang">
+<input type="number" id="lebar" placeholder="Lebar">
+<button id="hitungBtn">Hitung</button>
+<p id="hasil"></p>
+
+  </section>  <section id="programming">
+    <h2>Programming</h2>
+    <p>Pemrograman adalah seni menulis kode. Contoh program sederhana dalam JavaScript:</p>
+    <pre>
+// JavaScript: Hitung luas persegi panjang
+function luasPersegiPanjang(panjang, lebar) {
+  return panjang * lebar;
+}
+console.log(luasPersegiPanjang(5, 10)); // Output: 50
+    </pre>
+  </section>  <section id="cyber">
+    <h2>Cyber Security</h2>
+    <p>Cyber Security membahas tentang perlindungan data, jaringan, dan sistem komputer dari ancaman cyber.</p>
+    <ul>
+      <li><b>Phishing</b> → email palsu untuk mencuri data login.</li>
+      <li><b>DDoS Attack</b> → serangan membanjiri server agar down.</li>
+      <li><b>SQL Injection</b> → manipulasi query database.</li>
+    </ul>
+  </section>  <section id="sistem">
+    <h2>Sistem Komputer</h2>
+    <p>Sistem komputer terdiri dari:</p>
+    <ul>
+      <li><b>Hardware</b> → CPU, RAM, Harddisk, GPU.</li>
+      <li><b>Software</b> → Sistem Operasi, aplikasi, driver.</li>
+      <li><b>User</b> → Pengguna yang mengoperasikan komputer.</li>
+    </ul>
+  </section>  <section id="server">
+    <h2>Server</h2>
+    <p>Server adalah komputer yang menyediakan layanan untuk komputer lain.</p>
+  </section>  <section id="portfolio">
+    <h2>Portofolio</h2>
+    <p>Halo, saya Danar — seorang <b>Web Engineer</b>. Berikut adalah beberapa link portofolio saya:</p>
+    <div class="social-links">
+      <a href="https://instagram.com/danarmangansega" target="_blank">Instagram</a>
+      <a href="https://tiktok.com/@danarmangansega" target="_blank">TikTok</a>
+      <a href="mailto:danarsukma028@gmail.com">Contact Me</a>
+    </div>
+  </section>  <section id="tentang">
+    <h2>Tentang</h2>
+    <p>Website ini dibuat dengan sepenuh hati oleh Danar, seorang pemula Web Engineer yang berfokus pada pengembangan website interaktif dan aman.</p>
+  </section>  <footer>
+    <p>&copy; 2025 Danar | Dibuat dengan ❤</p>
+  </footer><button id="toTop">⬆ Kembali ke Atas</button>
+
+  <script>
+  document.addEventListener('DOMContentLoaded', () => {
+    // Smooth scrolling & active menu highlight
+    const navLinks = document.querySelectorAll('nav a');
+    window.addEventListener('scroll', () => {
+      let fromTop = window.scrollY + 100;
+      navLinks.forEach(link => {
+        const section = document.querySelector(link.getAttribute('href'));
+        if (section && section.offsetTop <= fromTop &&
+            section.offsetTop + section.offsetHeight > fromTop) {
+          link.classList.add('active');
+        } else {
+          link.classList.remove('active');
+        }
+      });
+
+      // Reveal sections on scroll
+      document.querySelectorAll('section').forEach(sec => {
+        if (sec.getBoundingClientRect().top < window.innerHeight - 50) {
+          sec.classList.add('visible');
+        }
+      });
+    });
+
+    // Scroll to top button
+    const topButton = document.getElementById('toTop');
+    window.addEventListener('scroll', () => {
+      topButton.style.display = window.scrollY > 300 ? 'block' : 'none';
+    });
+    topButton.addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
+    // Kalkulator luas persegi panjang
+    const hitungBtn = document.getElementById('hitungBtn');
+    if (hitungBtn) {
+      hitungBtn.addEventListener('click', () => {
+        const p = parseFloat(document.getElementById('panjang').value);
+        const l = parseFloat(document.getElementById('lebar').value);
+        const hasil = document.getElementById('hasil');
+        if (isNaN(p) || isNaN(l)) {
+          hasil.textContent = 'Masukkan angka yang valid!';
+        } else {
+          hasil.textContent = `Luas: ${p * l}`;
+        }
+      });
+    }
+
+    // Search bar filter
+    const searchBar = document.getElementById('searchBar');
+    searchBar.addEventListener('input', () => {
+      const keyword = searchBar.value.toLowerCase();
+      document.querySelectorAll('section').forEach(sec => {
+        sec.style.display = sec.innerText.toLowerCase().includes(keyword) ? 'block' : 'none';
+      });
+    });
+
+    // Reveal first sections
+    document.querySelectorAll('section').forEach(sec => {
+      if (sec.getBoundingClientRect().top < window.innerHeight - 50) {
+        sec.classList.add('visible');
+      }
+    });
+  });
+  </script></body>
+</html>
